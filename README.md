@@ -43,7 +43,7 @@ Projects I design and ship using AI-assisted development. I add every new projec
 - I write the spec first: goals, constraints and acceptance criteria, then let Claude implement.
 - I review every change, run it, and steer with concrete feedback instead of accepting output blindly.
 - I keep the engineering honest with tests, CI (GitHub Actions) and readable READMEs.
-- I break big work into small pull requests — e.g. 11 PRs across my election map and game repos this month.
+- I break big work into small, reviewable pull requests.
 
 | Project | What it is | Stack | Date |
 |---|---|---|---|
