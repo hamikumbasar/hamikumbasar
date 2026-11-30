@@ -28,9 +28,9 @@ Projects I design and ship using AI-assisted development. I add every new projec
 Project	What it is	Stack	Date
 🐛 Bug Avcısı · Play	Platformer set in Istanbul over one day and night, with vector cartoon art, bosses and an Android build.	JavaScript, HTML5 Canvas, Capacitor	2026
 🚗 Boğaz Yolu	Time-attack racing along the Bosphorus with branching routes, plus İstanbul Turbo, a 3D race on the real city map.	JavaScript, HTML5 Canvas, 3D	2026
-💣 Bomba Ustası	Maze-and-dynamite game: 50 levels, 5 bosses and up to 4-player local battles, with phones as controllers.	JavaScript, HTML5 Canvas	2026
+💣 Bomba Ustası · Play	Maze-and-dynamite game: 50 levels, 5 bosses and up to 4-player local battles, with phones as controllers.	JavaScript, HTML5 Canvas	2026
 🧱 MyExBlock · Play	74-level brick-breaker for browser, phone and Android TV, with an Arduino controller.	JavaScript, Android, Arduino	2026
-🚀 Uzay Savaşı	2D space shooter with story and endless modes, XP and weapon upgrades; web rewrite of an earlier Java Swing version.	JavaScript, Java Swing	2026
+🚀 Uzay Savaşı · Play	2D space shooter with story and endless modes, XP and weapon upgrades; web rewrite of an earlier Java Swing version.	JavaScript, Java Swing	2026
 🗺️ Mozaik Atlası	Browser-based historical atlas with 321 maps in 14 chapters.	JavaScript	2026
 ⏰ Alarm Mesajım	Android app that shows your message as a full-screen alarm at a chosen time, with repeat and snooze.	Java, Android	2026
 <!-- TEMPLATE for a new project: copy the line below ABOVE this comment and fill it in | 🆕 [**Project Name**](https://github.com/hamikumbasar/repo-name) · [Play](https://hamikumbasar.github.io/repo-name/) | One-sentence description. | Tech, Tech | 2026 | -->
