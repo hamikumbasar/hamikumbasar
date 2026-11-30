@@ -39,6 +39,12 @@ These days I build most of my projects with AI-assisted development ("vibe codin
 
 Projects I design and ship using AI-assisted development. I add every new project here.
 
+### How I work with AI
+- I write the spec first: goals, constraints and acceptance criteria, then let Claude implement.
+- I review every change, run it, and steer with concrete feedback instead of accepting output blindly.
+- I keep the engineering honest with tests, CI (GitHub Actions) and readable READMEs.
+- I break big work into small pull requests — e.g. 11 PRs across my election map and game repos this month.
+
 | Project | What it is | Stack | Date |
 |---|---|---|---|
 | 🐛 [**Bug Avcısı**](https://github.com/hamikumbasar/bug-avcisi) · [Play](https://hamikumbasar.github.io/bug-avcisi/) | Platformer set in Istanbul over one day and night, with vector cartoon art, bosses and an Android build. | JavaScript, HTML5 Canvas, Capacitor | 2026 |
