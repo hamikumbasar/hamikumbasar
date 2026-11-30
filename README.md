@@ -46,7 +46,6 @@ Projects I design and ship using AI-assisted development. I add every new projec
 | 💣 [**Bomba Ustası**](https://github.com/hamikumbasar/bomba-ustasi) · [Play](https://hamikumbasar.github.io/bomba-ustasi/) | Maze-and-dynamite game: 50 levels, 5 bosses and up to 4-player local battles, with phones as controllers. | JavaScript, HTML5 Canvas | 2026 |
 | 🧱 [**MyExBlock**](https://github.com/hamikumbasar/blok-kirma) · [Play](https://hamikumbasar.github.io/blok-kirma/) | 74-level brick-breaker for browser, phone and Android TV, with an Arduino controller. | JavaScript, Android, Arduino | 2026 |
 | 🚀 [**Uzay Savaşı**](https://github.com/hamikumbasar/uzay-savasi) · [Play](https://hamikumbasar.github.io/uzay-savasi/) | 2D space shooter with story and endless modes, XP and weapon upgrades; web rewrite of an earlier Java Swing version. | JavaScript, Java Swing | 2026 |
-| 🗺️ **Mozaik Atlası** | Browser-based historical atlas with 321 maps in 14 chapters. | JavaScript | 2026 |
 | ⏰ **Alarm Mesajım** | Android app that shows your message as a full-screen alarm at a chosen time, with repeat and snooze. | Java, Android | 2026 |
 <!-- TEMPLATE for a new project: copy the line below ABOVE this comment and fill it in
 | 🆕 [**Project Name**](https://github.com/hamikumbasar/repo-name) · [Play](https://hamikumbasar.github.io/repo-name/) | One-sentence description. | Tech, Tech | 2026 |
